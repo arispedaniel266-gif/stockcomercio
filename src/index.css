@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-body: 'DM Sans', system-ui, sans-serif;
+    --norte-canvas: #fbf6ee;
+    --norte-surface: #fffdf9;
+    --norte-ink: #2a1e17;
+    --norte-anil: #1f4e78;
+    --norte-maiz: #d47214;
+    --norte-cardon: #2a7b4c;
+    --norte-colorado: #b83227;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: var(--norte-canvas);
+    color: var(--norte-ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Northern Argentine aguayo & adobe geometric lattice */
+.andean-canvas {
+  background-color: #fbf6ee;
+  background-image: url("data:image/svg+xml,%3Csvg width='56' height='56' viewBox='0 0 56 56' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23c4976c' stroke-width='1.15' stroke-opacity='0.26'%3E%3Cpath d='M28 4L52 28L28 52L4 28Z'/%3E%3Cpath d='M28 14L42 28L28 42L14 28Z'/%3E%3Crect x='25' y='25' width='6' height='6' transform='rotate(45 28 28)'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "StockRegional Humahuaca",
+  "description": "Sistema de gestión de inventario, control de stock y registro de ventas diarias para comercios regionales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
